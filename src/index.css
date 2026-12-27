@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@theme {
+  /* Semantic Crowd Zone Colors */
+  --color-zone-safe: #15803D;
+  --color-on-zone-safe: #FFFFFF;
+  --color-zone-safe-container: #DCFCE7;
+  --color-on-zone-safe-container: #14532D;
+
+  --color-zone-rising: #B45309;
+  --color-on-zone-rising: #FFFFFF;
+  --color-zone-rising-container: #FEF3C7;
+  --color-on-zone-rising-container: #78350F;
+
+  --color-zone-critical: #B91C1C;
+  --color-on-zone-critical: #FFFFFF;
+  --color-zone-critical-container: #FEE2E2;
+  --color-on-zone-critical-container: #7F1D1D;
+
+  /* Light Palette from Stitch Designs */
+  --color-light-primary: #903F00;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #B45309;
+  --color-light-on-primary-container: #FFF1EB;
+
+  --color-light-secondary: #006399;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #7BC2FF;
+  --color-light-on-secondary-container: #004F7B;
+
+  --color-light-tertiary: #005998;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #0072C0;
+  --color-light-on-tertiary-container: #EEF3FF;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #FBF9F6;
+  --color-light-on-background: #1B1C1A;
+  --color-light-surface: #FBF9F6;
+  --color-light-surface-dim: #DBDAD7;
+  --color-light-surface-bright: #FBF9F6;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F5F3F0;
+  --color-light-surface-container: #EFEEEB;
+  --color-light-surface-container-high: #EAE8E5;
+  --color-light-surface-container-highest: #E4E2DF;
+  --color-light-on-surface: #1B1C1A;
+  --color-light-surface-variant: #FADDCE;
+  --color-light-on-surface-variant: #564338;
+  --color-light-outline: #897267;
+  --color-light-outline-variant: #DDC1B3;
+  --color-light-inverse-surface: #30312F;
+  --color-light-inverse-on-surface: #F2F0ED;
+  --color-light-inverse-primary: #FFB68E;
+
+  /* Spacing tokens */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+
+  /* Typography */
+  --font-display: "Archivo", sans-serif;
+  --font-headline: "Archivo", sans-serif;
+  --font-title: "Archivo", sans-serif;
+  --font-body: "Outfit", sans-serif;
+  --font-label: "Outfit", sans-serif;
+  --font-mono: "Spline Sans Mono", monospace;
+  --font-devanagari: "Noto Sans Devanagari", sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+    font-family: var(--font-body);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+}
+
+.font-devanagari {
+  font-family: "Noto Sans Devanagari", "Outfit", sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth tactile button press */
+@media (prefers-reduced-motion: no-preference) {
+  button, a {
+    transition-property: background-color, border-color, color, opacity, transform;
+    transition-duration: 150ms;
+    transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  button:active:not(:disabled), a:active {
+    transform: scale(0.99);
+  }
+}

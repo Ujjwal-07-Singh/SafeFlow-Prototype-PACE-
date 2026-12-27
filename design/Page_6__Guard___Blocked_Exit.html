@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page 6: Guard &amp; Blocked Exit — P.A.C.E.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2e9c16d0e1d0eada===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'zone-safe': '#15803D',
+        'on-zone-safe': '#FFFFFF',
+        'zone-safe-container': '#DCFCE7',
+        'on-zone-safe-container': '#14532D',
+        'zone-rising': '#B45309',
+        'on-zone-rising': '#FFFFFF',
+        'zone-rising-container': '#FEF3C7',
+        'on-zone-rising-container': '#78350F',
+        'zone-critical': '#B91C1C',
+        'on-zone-critical': '#FFFFFF',
+        'zone-critical-container': '#FEE2E2',
+        'on-zone-critical-container': '#7F1D1D',
+        'light-primary': '#903F00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B45309',
+        'light-on-primary-container': '#FFF1EB',
+        'light-secondary': '#006399',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#7BC2FF',
+        'light-on-secondary-container': '#004F7B',
+        'light-tertiary': '#005998',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0072C0',
+        'light-on-tertiary-container': '#EEF3FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F6',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FBF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F0',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#EAE8E5',
+        'light-surface-container-highest': '#E4E2DF',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#FADDCE',
+        'light-on-surface-variant': '#564338',
+        'light-outline': '#897267',
+        'light-outline-variant': '#DDC1B3',
+        'light-inverse-surface': '#30312F',
+        'light-inverse-on-surface': '#F2F0ED',
+        'light-inverse-primary': '#FFB68E',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB68E',
+        'dark-on-primary': '#532200',
+        'dark-primary-container': '#B45309',
+        'dark-on-primary-container': '#FFF1EB',
+        'dark-secondary': '#94CCFF',
+        'dark-on-secondary': '#003352',
+        'dark-secondary-container': '#0168A0',
+        'dark-on-secondary-container': '#C9E3FF',
+        'dark-tertiary': '#9FCAFF',
+        'dark-on-tertiary': '#003259',
+        'dark-tertiary-container': '#0072C0',
+        'dark-on-tertiary-container': '#EEF3FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DF',
+        'dark-surface': '#131412',
+        'dark-surface-dim': '#131412',
+        'dark-surface-bright': '#393938',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E4E2DF',
+        'dark-surface-variant': '#564338',
+        'dark-on-surface-variant': '#DDC1B3',
+        'dark-outline': '#A48C7F',
+        'dark-outline-variant': '#564338',
+        'dark-inverse-surface': '#E4E2DF',
+        'dark-inverse-on-surface': '#30312F',
+        'dark-inverse-primary': '#9B4500',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Archivo"', 'sans-serif'],
+        'headline': ['"Archivo"', 'sans-serif'],
+        'title': ['"Archivo"', 'sans-serif'],
+        'body': ['"Outfit"', 'sans-serif'],
+        'label': ['"Outfit"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; overflow: hidden; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-screen flex flex-col max-w-[390px] mx-auto bg-light-surface">
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <a href="../pace-p5-operator-monitor/Page5OperatorMonitor.html" class="inline-flex items-center gap-gutter-xs text-light-on-surface font-label text-label-sm">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+        <span data-design-text-token="label-sm">Monitor</span>
+      </a>
+      <h1 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Guard &amp; Blocked Exit</h1>
+      <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">6 / 7</span>
+    </header>
+
+    <main class="flex-1 p-gutter-lg flex flex-col gap-gutter-md">
+      <!-- Active Guard Action Card -->
+      <article id="guard-card" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-light-surface-container-lowest border-2 border-zone-critical p-gutter-lg flex flex-col gap-gutter-md">
+        <header class="flex items-start justify-between gap-gutter-sm">
+          <div>
+            <span class="font-label text-label-sm text-zone-critical uppercase" data-design-text-token="label-sm">Urgent · Guard 04</span>
+            <h2 class="font-headline text-headline-md text-light-on-surface mt-gutter-xs" data-design-text-token="headline-md">North Stairs (25m)</h2>
+          </div>
+          <span id="guard-badge" class="px-gutter-sm py-gutter-xs rounded-full bg-zone-critical text-on-zone-critical font-label text-label-sm shrink-0" data-design-text-token="label-sm">Too Tight</span>
+        </header>
+
+        <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+          People are pushing at the stairs. Walk there now and point travelers to <strong id="target-exit">Exit B</strong>.
+        </p>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <button id="going-btn" type="button" onclick="confirmGoing()" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full py-gutter-sm px-gutter-md rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors">
+            <span id="going-label" data-design-text-token="label-lg">I Am Going Now</span>
+          </button>
+          <button id="backup-btn" type="button" hidden onclick="switchBackup()" class="w-full py-gutter-sm px-gutter-md rounded-md bg-light-secondary text-light-on-secondary font-label text-label-lg">
+            <span data-design-text-token="label-lg">Switch to Backup Exit C</span>
+          </button>
+        </div>
+      </article>
+
+      <!-- Unexpected Situation Handler -->
+      <section class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">If Something Goes Wrong</span>
+          <span class="material-symbols-outlined text-[16px] text-zone-rising" aria-hidden="true">report_problem</span>
+        </div>
+
+        <div id="blocked-msg" hidden role="alert" class="rounded bg-zone-critical-container border border-zone-critical p-gutter-sm text-on-zone-critical-container">
+          <p class="font-body text-body-sm" data-design-text-token="body-sm">Exit B is blocked! Tap “Switch to Backup Exit C” above to reroute everyone.</p>
+        </div>
+
+        <button type="button" onclick="triggerBlocked()" class="w-full py-gutter-xs px-gutter-md rounded bg-light-surface-container border border-light-outline-variant font-label text-label-sm text-light-on-surface">
+          <span data-design-text-token="label-sm">Test: Exit B Blocked</span>
+        </button>
+
+        <button type="button" onclick="markSafe()" class="w-full py-gutter-xs px-gutter-md rounded bg-zone-safe-container border border-zone-safe font-label text-label-sm text-on-zone-safe-container">
+          <span data-design-text-token="label-sm">Mark Area Safe (Done)</span>
+        </button>
+      </section>
+
+      <div id="guard-toast" hidden role="status" class="rounded-md bg-zone-safe-container border border-zone-safe p-gutter-md text-on-zone-safe-container">
+        <p id="guard-toast-text" class="font-body text-body-sm" data-design-text-token="body-sm">Confirmed.</p>
+      </div>
+
+      <div class="mt-auto">
+        <a href="../pace-p7-public-alert/Page7PublicAlert.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full py-gutter-md px-gutter-md rounded-md bg-light-surface-container border border-light-outline-variant text-light-on-surface font-label text-label-lg flex items-center justify-center gap-gutter-sm hover:border-light-primary transition-colors">
+          <span data-design-text-token="label-lg">Next: Public Sign &amp; SMS</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    function confirmGoing() {
+      const btn = document.getElementById('going-btn');
+      btn.disabled = true;
+      btn.classList.add('opacity-50', 'cursor-not-allowed');
+      document.getElementById('going-label').textContent = 'On the Way · Alerted';
+      showToast('Control room knows Guard 04 is on the way.');
+    }
+
+    function triggerBlocked() {
+      document.getElementById('blocked-msg').hidden = false;
+      document.getElementById('backup-btn').hidden = false;
+    }
+
+    function switchBackup() {
+      document.getElementById('target-exit').textContent = 'Backup Exit C';
+      document.getElementById('blocked-msg').hidden = true;
+      document.getElementById('backup-btn').hidden = true;
+      showToast('All signs and guards switched to Backup Exit C.');
+    }
+
+    function markSafe() {
+      const badge = document.getElementById('guard-badge');
+      badge.textContent = 'Safe';
+      badge.className = 'px-gutter-sm py-gutter-xs rounded-full bg-zone-safe text-on-zone-safe font-label text-label-sm shrink-0';
+      document.getElementById('guard-card').className = 'rounded-md bg-light-surface-container-lowest border-2 border-zone-safe p-gutter-lg flex flex-col gap-gutter-md';
+      showToast('Area marked safe. Crowd is moving normally.');
+    }
+
+    function showToast(msg) {
+      document.getElementById('guard-toast-text').textContent = msg;
+      document.getElementById('guard-toast').hidden = false;
+    }
+  </script>
+
+
+</body></html>

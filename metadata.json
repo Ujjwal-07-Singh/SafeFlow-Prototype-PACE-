@@ -1,0 +1,6 @@
+{
+  "name": "P.A.C.E. — Predictive Alert & Crowd Equilibrium",
+  "description": "Mobile-first crowd safety, safe pathway splitting, staff zone monitoring, guard dispatch, and bilingual public signage system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
